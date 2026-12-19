@@ -1,0 +1,11 @@
+<svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Health Synk">
+          <rect x="1" y="1" width="46" height="46" rx="14" fill="#086d64" />
+          <path
+            d="M13 12V36M35 12V36M8 24H18L22 16L27 32L30 24H40"
+            stroke="#f5fffb"
+            stroke-width="3.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <circle cx="35" cy="12" r="3.2" fill="#87e7b5" />
+        </svg>

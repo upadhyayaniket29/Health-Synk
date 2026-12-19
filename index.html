@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Health Synk · Inside the human body</title>
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="#home"
+        ><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="46" height="46" rx="14" fill="#086d64" />
+          <path
+            d="M13 12V36M35 12V36M8 24H18L22 16L27 32L30 24H40"
+            stroke="#f5fffb"
+            stroke-width="3.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <circle cx="35" cy="12" r="3.2" fill="#87e7b5" />
+        </svg>
+        <span>Health <b>Synk</b></span></a
+      >
+      <nav>
+        <a href="#home"><i data-lucide="house"></i>Home</a
+        ><a href="#anatomy"><i data-lucide="book-open"></i>Anatomy</a
+        ><a href="#wearables"><i data-lucide="watch"></i>Wearables</a>
+      </nav>
+      <button id="sources"><i data-lucide="library"></i>Sources</button
+      ><button id="help" aria-label="Help">
+        <i data-lucide="circle-help"></i>
+      </button>
+    </header>
+    <main>
+      <aside>
+        <h2></h2>
+        <label
+          ><i data-lucide="search"></i><input type="search" aria-label="Search"
+        /></label>
+        <div id="filter"></div>
+        <div id="list"></div>
+        <div id="product"></div>
+      </aside>
+      <section>
+        <div id="layers">
+          <button class="on" id="inside">
+            <i data-lucide="layers"></i>Cutaway</button
+          ><button id="outside"><i data-lucide="user-round"></i>Skin</button>
+        </div>
+        <div id="stage"></div>
+        <div class="tools">
+          <button title="Zoom out" id="minus">
+            <i data-lucide="minus"></i></button
+          ><button title="Zoom in" id="plus"><i data-lucide="plus"></i></button
+          ><button title="Reset view" id="reset">
+            <i data-lucide="scan"></i>
+          </button>
+        </div>
+        <small><i data-lucide="rotate-3d"></i>Drag to rotate</small>
+      </section>
+      <article></article>
+    </main>
+    <dialog>
+      <button id="close" aria-label="Close">×</button>
+      <div></div>
+    </dialog>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
