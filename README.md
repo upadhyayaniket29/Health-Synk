@@ -1,24 +1,55 @@
 # Health Synk
 
-Health Synk is an independent adult anatomy teaching prototype. It runs in a WebGL 2 browser without a backend, accounts or connected wearables.
+Explore how the body works in 3D. Watch a person take a bite of food, then follow it through the digestive system in a synchronized close-up.
 
-## Run and package
+![A cutaway of the body beside an enlarged small intestine during nutrient absorption](docs/images/digestion.png)
 
-- Open Health-Synk.html in a WebGL 2 browser, or serve dist from a static host.
-- For the editable version use Node 22, npm ci and npm run dev.
-- To build use npm run build, then python3 pack.py to regenerate the standalone HTML. Vercel settings are the Vite preset and dist output directory.
-- Run node verify.cjs http://localhost:5173 with a local development server running and Chromium at /usr/bin/chromium. It checks the initial progression, both view controls, stage navigation, device images and study entries. This browser check does not validate anatomy.
+**20 activities and health events** · **88 anatomy entries** · **3 wearable devices**
 
-## Demonstration
- 
-Home shows a synchronized 3D close-up beside the figure on wide screens and below it on phones. Drag the close-up to rotate, use the corner button to expand and move the slider to pause at any point in the step. Resume continues both views. Markers can represent material, movement or a signal. Shapes, timing and pathways are schematic.
+Health Synk runs in a WebGL 2 browser without an account, backend or paired device. It includes illustrations of adult male anatomy and reproductive health. The animations simplify anatomy and time for teaching and have not been clinically validated.
 
+## Try the explorer
 
-Select Eating food and switch between Cutaway and Skin while the hand lifts the apple. The same timeline continues. Pause to inspect a pose, select a progress segment to repeat a movement, or drag to rotate and pan. The opening movement precedes the numbered stages. The elapsed time of a demonstration does not correspond to actual physiological time.
+1. On **Home**, select **Eating food**. The animation starts automatically.
+2. Switch between **Skin** and **Cutaway** while the hand lifts the apple. Both views follow the same timeline.
+3. Expand the organ view and drag to rotate it. On phones, scroll below the figure to see the close-up.
+4. Move the slider to pause at a specific moment. Select **Resume** to continue or choose a progress segment to revisit a step.
 
-Home includes 20 activities or health events. Cancer uses a lung tumor example. The reproductive health and urinary examples include illustrated adult anatomy and fluid pathways. Consider an audience notice before a public presentation.
+The moving marker can represent material, a signal or a location. Other topics include breathing, sleep, bleeding and a lung tumor example.
 
-Anatomy includes 88 selected entries. Regional markers stand in for some structures. Muscle overlays and cell models are simplified. Wearables includes Apple Watch, WHOOP and Temple. Change to Skin to see the device exterior, or select Cutaway to examine the illustrated sensor mechanism. Drag inside the sensor diagram to rotate it separately. The optical paths, tissue layers, wavelengths represented by colors and hardware layouts are conceptual. There are no live biometric readings.
+## Anatomy atlas
+
+Search for an organ, muscle or cell to see its location, structure and function. Some entries use a regional marker to show where a structure sits.
+
+![The brain highlighted in the anatomy atlas alongside its location, structure and function](docs/images/anatomy.png)
+
+## Wearable sensors
+
+Choose **Apple Watch**, **WHOOP** or **Temple**. Use Skin to see where the device sits and Cutaway to explore the sensing mechanism. Drag the sensor diagram to rotate it independently. The diagrams illustrate measurement principles using simplified hardware and tissue layers. They display no live biometric data.
+
+![Temple sensor placement on the head and a diagram of motion sensor vibration](docs/images/wearables.png)
+
+## Run locally
+
+Download [Health-Synk.html](Health-Synk.html) and open the saved file in a WebGL 2 browser. To edit the project, install Node.js 22 and run the following commands from the repository root.
+
+```sh
+npm ci
+npm run dev
+```
+
+### Build and deploy
+
+```sh
+npm run build
+python3 pack.py
+```
+
+The build creates `dist/` for static hosting. The Python script regenerates the standalone HTML. For Vercel, choose the Vite preset and `dist` as the output directory.
+
+### Browser checks
+
+With the development server running and Chromium installed at `/usr/bin/chromium`, run `node verify.cjs http://localhost:5173`. Adjust the port if needed. The script checks animation progression, view controls, stage navigation, device images and study entries.
 
 ## Editing and attribution
 
